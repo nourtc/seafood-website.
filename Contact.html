@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bino | إتمام الطلب</title>
+  <link rel="stylesheet" href="contact.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h1 class="logo"><span class="B">B</span>in<span class="purple">o</span></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="order.html" class="active">Order</a>
+    </nav>
+  </header>
+
+  <!-- ORDER SECTION -->
+  <section class="contact-container">
+    <h2>إتمام الطلب</h2>
+    <p>املأ بياناتك لتأكيد طلبك وسنتواصل معك لتأكيد التفاصيل.</p>
+
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="اسمك الكامل" required>
+      <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+      <textarea name="address" rows="3" placeholder="العنوان بالتفصيل" required></textarea>
+
+      <input type="text" name="product" placeholder="اسم المنتج" required>
+      <input type="number" name="quantity" value="1" min="1" required>
+      <input type="text" name="color" placeholder="لون المنتج" required>
+
+      <select name="payment" required>
+        <option value="الدفع عند الاستلام">الدفع عند الاستلام</option>
+      </select>
+
+      <button type="submit">تأكيد الطلب</button>
+    </form>
+
+    <div class="direct-contact">
+      <p>أو تواصل معنا مباشرة:</p>
+      <a href="https://wa.me/201149539318" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+      <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="social-icons">
+      <a href="01149539318"><i class="fab fa-whatsapp"></i></a>
+      <a href="http://tiktok.com/@bino_077"><i class="fab fa-tiktok"></i></a>
+      <a href="https://www.instagram.com/bino_077?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==#"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/BINO30?mibextid=ZbWKwL"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>© 2025 Bino. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.querySelector(".contact-form").addEventListener("submit", function(e){
+      e.preventDefault();
+
+      // نجيب البيانات من الفورم
+      const name = document.querySelector('input[name="name"]').value;
+      const phone = document.querySelector('input[name="phone"]').value;
+      const address = document.querySelector('textarea[name="address"]').value;
+      const product = document.querySelector('input[name="product"]').value;
+      const quantity = document.querySelector('input[name="quantity"]').value;
+      const color = document.querySelector('input[name="color"]').value;
+      const payment = document.querySelector('select[name="payment"]').value;
+
+      // نجهز الرسالة
+      let message = `طلب جديد ✅%0A`;
+      message += `👤 الاسم: ${name}%0A`;
+      message += `📞 الهاتف: ${phone}%0A`;
+      message += `🏠 العنوان: ${address}%0A`;
+      message += `👕 المنتج: ${product}%0A`;
+      message += `🎨 اللون: ${color}%0A`;
+      message += `🔢 الكمية: ${quantity}%0A`;
+      message += `💳 طريقة الدفع: ${payment}`;
+
+      // افتح واتساب
+      window.open(`https://wa.me/201019938567?text=${message}`, '_blank');
+    });
+  </script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.9);
+  padding: 15px 40px;
+  backdrop-filter: blur(5px);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.purple {
+  color: #faf9fb;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #555455;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #595859;
+}
+
+nav a:hover::after, nav a.active::after {
+  width: 100%;
+}
+
+/* ORDER SECTION */
+.contact-container {
+  max-width: 700px;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.contact-container h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #919091;
+}
+
+.contact-container p {
+  font-size: 18px;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input, 
+.contact-form textarea, 
+.contact-form select {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  padding: 12px;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus,
+.contact-form select:focus {
+  box-shadow: 0 0 10px #acacac;
+}
+
+.contact-form button {
+  background: #737374;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.contact-form button:hover {
+  transform: scale(1.05);
+  background: #9b9b9b
+}
+
+/* DIRECT CONTACT LINKS */
+.direct-contact {
+  margin-top: 30px;
+}
+
+.direct-contact a {
+  display: inline-block;
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.direct-contact a:hover {
+  transform: scale(1.1);
+  color: #727272;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(#7f7f7f);
+  margin-top: 50px;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.3) rotate(10deg);
+  color: #7a797b;
+}
+
+.B {
+  color: #f9f7fa;
+}
+</style>
+</html>

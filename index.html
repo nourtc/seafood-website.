@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bino | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- شريط الخصم -->
+  <div class="discount-bar">
+    <span>🔥 خصم 25% علي اول 10 تيشرتات هتباع  🔥</span>
+  </div>
+
+  <!-- الهيدر -->
+  <header>
+    <nav>
+      <h1><span class="B">B</span>in<span class="O">o</span></h1>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <section class="hero">
+    <h2>Welcome to <span class="z-text">Bino</span></h2>
+    <p>Streetwear that speaks for you.</p>
+    <a href="shop.html" class="btn">Shop Now</a>
+  </section>
+
+  <!-- أيقونات السوشيال -->
+  <div class="socials">
+    <a href="http://tiktok.com/@bino_077" target="_blank" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="https://www.instagram.com/bino_077?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.facebook.com/BINO30?mibextid=ZbWKwL" target="_blank" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+  </div>
+
+  <!-- زر واتساب عائم -->
+  <a href="https://wa.me/201149539318" target="_blank" class="whatsapp-btn"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <!-- الفوتر -->
+  <footer>
+    <p>© 2025 Bino. All rights reserved.</p>
+  </footer>
+
+</body>
+<style>
+    /* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* شريط الخصم */
+.discount-bar {
+  background: linear-gradient(135deg, #000000, #1a1a1a, #c7bdbd);
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem;
+  font-weight: bold;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.discount-bar span {
+  display: inline-block;
+  animation: moveText 12s linear infinite;
+}
+
+@keyframes moveText {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* الهيدر */
+header {
+  background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
+  color: #fff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.B {
+  color: #f2edf4;
+}
+
+.O {
+  color: #f0eef1;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a.active, nav a:hover {
+  color: #fdf9ffc6;
+}
+
+/* القسم الرئيسي */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+    background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
+
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.z-text {
+  color: #fff; 
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #cfaa8577, #dfcd9a6d);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(228, 201, 240, 0.6);
+}
+
+/* أيقونات السوشيال */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.social-btn {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
+
+  color: white;
+  font-size: 1.4rem;
+  border-radius: 50%;
+  transition: transform 0.3s ease,  0.3s ease;
+}
+
+.social-btn:hover {
+  transform: scale(1.2) rotate(10deg);
+  background: #59554a;
+  
+}
+
+/* زر واتساب */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 26px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-decoration: none;
+  z-index: 999;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #111;
+  color: #fff;
+}
+
+</style>
+</html>
